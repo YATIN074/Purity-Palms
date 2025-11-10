@@ -1,0 +1,158 @@
+/* Color Palette */
+:root {
+    --cream: #f9f7f3;
+    --mint: #d8e3d7;
+    --sage: #9ebfa4;
+    --beige: #f0e4d7;
+    --text: #4a4a4a;
+  }
+  
+  /* Global Styles */
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--cream);
+    color: var(--text);
+    line-height: 1.6;
+  }
+  
+  /* Header */
+  header {
+    background-color: var(--mint);
+    color: var(--text);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    border-bottom: 2px solid var(--sage);
+  }
+  
+  header h1 {
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+  }
+  
+  nav a {
+    margin-left: 1rem;
+    text-decoration: none;
+    color: var(--text);
+    padding: 0.4rem 0.8rem;
+    border-radius: 5px;
+  }
+  
+  nav a.active,
+  nav a:hover {
+    background-color: var(--sage);
+    color: white;
+  }
+  
+  /* Hero Section */
+  .hero {
+    background-color: var(--beige);
+    text-align: center;
+    padding: 4rem 1rem;
+  }
+  
+  .hero h2 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+  
+  /* Products Section */
+  .products {
+    text-align: center;
+    padding: 2rem 1rem;
+    background-color: #89a68f;
+  }
+  
+  .products h2 {
+    margin-bottom: 1.5rem;
+    font-size: 3rem;
+    
+  }
+  
+  .product-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem 4rem;
+  }
+  
+  .product {
+    background: white;
+    width: 250px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: solid 1px blue;
+    border-radius: 100%;
+  }
+  
+  .product:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .product img {
+    width: 100%;
+    border-radius: 10px;
+  }
+  
+  .product h3 {
+    margin-top: 0.8rem;
+    color: var(--text);
+  }
+  
+  /* Contact Page */
+  .contact {
+    padding: 2rem;
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+  }
+  
+  form {
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+  }
+  
+  label {
+    text-align: left;
+    margin: 0.5rem 0 0.2rem;
+  }
+  
+  input, textarea {
+    padding: 0.7rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+  
+  button {
+    margin-top: 1rem;
+    padding: 0.8rem;
+    background-color: var(--sage);
+    border: none;
+    color: white;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  
+  button:hover {
+    background-color: #89a68f;
+  }
+  
+  /* Footer */
+  footer {
+    background-color: var(--mint);
+    text-align: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+  }
+  
